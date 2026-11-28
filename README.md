@@ -133,3 +133,15 @@ An alternative to ACLs are bucket policies, which are JSON rules used to allow o
 ### What my bucket policy does
 
 My bucket policy denies everyone from deleting my index.html file in the bucket. I tested this by trying to delete index.html and I saw permission denied error.
+
+## Project Portfolio
+
+View my completed project documentation, AWS implementation screenshots, and learning progress on NextWork:
+
+[View Project on NextWork](https://nextwork.ai/lighthearted_vermilion_calm_ackee/docs/70e2d059-31ab-5f67-8c58-f5edbd451140)
+
+## Project Status
+
+- AWS S3 static website hosting completed.
+- Project documentation and screenshots available.
+- S3 bucket deleted after project completion to avoid ongoing charges.
